@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.OiyxFileManager" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/oiyx_yellow</item>
+        <item name="colorPrimaryVariant">@color/oiyx_yellow_dark</item>
+        <item name="colorOnPrimary">@color/oiyx_black</item>
+        <item name="colorSecondary">@color/oiyx_yellow_light</item>
+        <item name="colorOnSecondary">@color/oiyx_black</item>
+        <item name="android:statusBarColor">@color/oiyx_black</item>
+        <item name="android:navigationBarColor">@color/oiyx_black</item>
+        <item name="android:windowBackground">@color/oiyx_dark_bg</item>
+        <item name="colorSurface">@color/oiyx_card_bg</item>
+        <item name="colorOnSurface">@color/oiyx_text_primary</item>
+        <item name="colorError">@color/oiyx_error</item>
+    </style>
+</resources>

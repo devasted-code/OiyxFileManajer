@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="oiyx_yellow">#FFD700</color>
+    <color name="oiyx_yellow_dark">#E6C200</color>
+    <color name="oiyx_yellow_light">#FFE44D</color>
+    <color name="oiyx_white">#FFFFFF</color>
+    <color name="oiyx_black">#0A0A0A</color>
+    <color name="oiyx_dark_bg">#121212</color>
+    <color name="oiyx_card_bg">#1E1E1E</color>
+    <color name="oiyx_text_primary">#FFFFFF</color>
+    <color name="oiyx_text_secondary">#B0B0B0</color>
+    <color name="oiyx_accent">#FFD700</color>
+    <color name="oiyx_error">#FF5252</color>
+    <color name="oiyx_success">#4CAF50</color>
+    <color name="terminal_bg">#0D0D0D</color>
+    <color name="terminal_text">#00FF00</color>
+    <color name="terminal_prompt">#FFD700</color>
+</resources>

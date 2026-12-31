@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Oiyx File Manager</string>
+    <string name="tab_files">Files</string>
+    <string name="tab_terminal">Terminal</string>
+    <string name="permission_required">Storage permission is required</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="empty_folder">This folder is empty</string>
+    <string name="parent_dir">..</string>
+    <string name="new_folder">New Folder</string>
+    <string name="delete">Delete</string>
+    <string name="rename">Rename</string>
+    <string name="copy">Copy</string>
+    <string name="move">Move</string>
+    <string name="share">Share</string>
+    <string name="properties">Properties</string>
+    <string name="terminal_hint">Type command and press Enter…</string>
+    <string name="clear_terminal">Clear</string>
+    <string name="welcome_terminal">Oiyx Terminal v1.0\nType \'help\' for available commands\n</string>
+</resources>
